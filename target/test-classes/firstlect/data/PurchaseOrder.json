@@ -1,0 +1,13 @@
+[
+  {
+    "email": "tee@yopmail.com",
+    "password": "Test@123",
+    "product": "ZARA COAT 3"
+  },
+  {
+    "email": "tee1@yopmail.com",
+    "password": "Test@123",
+    "product": "ADIDAS ORIGINAL"
+  }
+]
+//get[0] karke first object and then other, this is json object which has array of user detail object

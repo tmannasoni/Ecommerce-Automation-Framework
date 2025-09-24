@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel = "tests" name="Suite">
+<groups>
+   <run>
+
+       <include name="ErrorHandling"/>
+
+   </run>
+
+</groups>
+
+
+
+
+
+  <test thread-count="5" name="Submit order test">
+    <classes>
+      <class name="firstlect.Firstlect2"/>
+
+    </classes>
+  </test> <!-- Test -->
+  
+  <test thread-count="5" name="Negative Testcases">
+    <classes>
+     
+      <class name="firstlect.ErrorValidations"/>
+     
+    </classes>
+  </test> 
+  
+   
+  
+</suite> <!-- Suite -->
+
+ <!-- arallel = "tests" helps tests run parallely. helps to speed up
+//methods can also be run parallely in same file by parallel = "methods"
+// to run selective tests, we use grouping -->

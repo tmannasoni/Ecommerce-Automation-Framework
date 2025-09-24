@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="firstlect.TestComponents.Listerners"/>
+  </listeners>
+  <test thread-count="5" name="Submit order test(failed)">
+    <classes>
+      <class name="firstlect.Firstlect2">
+        <methods>
+          <include name="tearDown"/>
+          <include name="OrderHistoryTest" invocation-numbers="1"/>
+          <include name="launchAppliation"/>
+          <include name="Firstlect1"/>
+        </methods>
+      </class> <!-- firstlect.Firstlect2 -->
+    </classes>
+  </test> <!-- Submit order test(failed) -->
+  <test thread-count="5" name="Negative Testcases(failed)">
+    <classes>
+      <class name="firstlect.ErrorValidations">
+        <methods>
+          <include name="tearDown"/>
+          <include name="launchAppliation"/>
+          <include name="LoginError"/>
+        </methods>
+      </class> <!-- firstlect.ErrorValidations -->
+    </classes>
+  </test> <!-- Negative Testcases(failed) -->
+</suite> <!-- Failed suite [Suite] -->
